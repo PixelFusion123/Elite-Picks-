@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trending Finds | Shopify Picks</title>
+
+<style>
+
+/* GENERAL */
+body{
+margin:0;
+font-family: 'Segoe UI', sans-serif;
+background: linear-gradient(135deg,#8e44ad,#ff9ff3,#d980fa);
+background-size: 400% 400%;
+animation: gradientMove 12s ease infinite;
+color:#333;
+}
+
+@keyframes gradientMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+h1{
+text-align:center;
+color:white;
+margin-top:40px;
+font-size:42px;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+}
+
+nav h2{
+color:white;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav ul li{
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+nav ul li:hover{
+transform:scale(1.1);
+}
+
+/* PRODUCTS GRID */
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
+padding:60px;
+}
+
+/* CARD */
+
+.card{
+width:100%;
+height:320px;
+perspective:1000px;
+}
+
+.card-inner{
+position:relative;
+width:100%;
+height:100%;
+transition:transform 0.8s;
+transform-style:preserve-3d;
+}
+
+.card:hover .card-inner{
+transform:rotateY(180deg);
+}
+
+/* CARD SIDES */
+
+.card-front,
+.card-back{
+position:absolute;
+width:100%;
+height:100%;
+border-radius:20px;
+backface-visibility:hidden;
+background:white;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+padding:20px;
+}
+
+.card-front img{
+width:120px;
+margin-bottom:15px;
+}
+
+.card-back{
+transform:rotateY(180deg);
+background:linear-gradient(135deg,#ff9ff3,#c56cf0);
+color:white;
+}
+
+/* BUTTON */
+
+.buy-btn{
+margin-top:10px;
+padding:12px 20px;
+background:white;
+color:#8e44ad;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.buy-btn:hover{
+transform:scale(1.1);
+background:#f1f1f1;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>Shopify Trend Picks</h2>
+<ul>
+<li>Home</li>
+<li>Trending</li>
+<li>Products</li>
+<li>Contact</li>
+</ul>
+</nav>
+
+<h1>Trending Shopify Products</h1>
+
+<section class="products">
+
+<!-- PRODUCT 1 -->
+
+<div class="card">
+<div class="card-inner">
+
+<div class="card-front">
+<img src="images/product1.png">
+<h3>Product Name</h3>
+<p>$00.00</p>
+</div>
+
+<div class="card-back">
+<h3>Product Name</h3>
+<p>Top trending item</p>
+<a href="#" class="buy-btn">Buy on Shopify</a>
+</div>
+
+</div>
+</div>
+
+<!-- PRODUCT 2 -->
+
+<div class="card">
+<div class="card-inner">
+
+<div class="card-front">
+<img src="images/product2.png">
+<h3>Product Name</h3>
+<p>$00.00</p>
+</div>
+
+<div class="card-back">
+<h3>Product Name</h3>
+<p>Popular choice</p>
+<a href="#" class="buy-btn">Buy on Shopify</a>
+</div>
+
+</div>
+</div>
+
+<!-- PRODUCT 3 -->
+
+<div class="card">
+<div class="card-inner">
+
+<div class="card-front">
+<img src="images/product3.png">
+<h3>Product Name</h3>
+<p>$00.00</p>
+</div>
+
+<div class="card-back">
+<h3>Product Name</h3>
+<p>Highly rated</p>
+<a href="#" class="buy-btn">Buy on Shopify</a>
+</div>
+
+</div>
+</div>
+
+<!-- PRODUCT 4 -->
+
+<div class="card">
+<div class="card-inner">
+
+<div class="card-front">
+<img src="images/product4.png">
+<h3>Product Name</h3>
+<p>$00.00</p>
+</div>
+
+<div class="card-back">
+<h3>Product Name</h3>
+<p>Must-have item</p>
+<a href="#" class="buy-btn">Buy on Shopify</a>
+</div>
+
+</div>
+</div>
+
+</section>
+
+<footer>
+© 2026 Shopify Trending Finds
+</footer>
+
+</body>
+</html>
